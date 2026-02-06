@@ -1,0 +1,19 @@
+body {
+    background-color:rgb(199, 235, 235);
+} 
+h1 {
+    accent-color:rgb(4, 163, 163);
+}
+
+.banner {
+
+border: 10mm; 
+white-space: nowrap;
+overflow: hidden;
+animation: marquee 15s linear infinite;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(100%);}
+    100%{transform: translateY(-100%);}
+}
